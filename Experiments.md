@@ -1,4 +1,4 @@
-# Overview
+# Experiments Overview
 Each experiment is designed to address one or multiple questions. The process involves modifying the simulator code, generating data, and adjusting post-generation scripts. This cycle is repeated until all questions are answered or it becomes clear that they cannot be answered.
 
 # Naming Convention
