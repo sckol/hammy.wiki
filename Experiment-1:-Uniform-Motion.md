@@ -17,3 +17,13 @@ Check that that the most probable trajectory is indeed a uniform motion and dete
 Intuitively this should be true, because displacement of the particle after `N/10` approximates with normal distribution. Log probability of normal distribution is a squere function -- just like a Lagrangian of a free particle. When we speak about trajectory, we consider combined events (at time `t_1` particle is here and at `t_2` there), so log probabilities are sumed up. The most probable trajectory is the one with the minimal total (or "integral") log probability, which corresponds to action functional minimization in Lagrangian mechanics.
 
 "The most probable" trajectory can be understood in two ways. First -- we check the most probable position at each time in set. Second -- for each iteration we form a tuple of positions for give set of times and find the most probable tuple. Obviously the second way requires more iterations to converge but is closer to the physical sense.
+
+# Hypothesis
+## Hypothesis 1: simple walk
+### Overview
+### Concrete Numbers
+### Implementations
+1-20
+### Incorrect Implementations List
+
+# Results
