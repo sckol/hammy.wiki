@@ -5,13 +5,12 @@ We make many iterations of random walk on 1D lattice with a fixed number of step
 Check that that the most probable trajectory is indeed a uniform motion and determine how many iterations are needed to prove that (to estimate resources better for the further experiments).
 
 # Tasks
-[] Generate such many iterations, so that the most probably trajectory exctly corresponds to the theoretical prediction.
-[] Find the most probable trajectories with different number of iterations (by sampling the iteration set) and find threshold, when the number of iterations is enough
-[] Look how this threshold depends on the number of steps
-[] Find the variation and other statistic values of the most probable positions depending on time
-[] Check different definitions of "the most probable trajectory" (see in *Rationale* section below) and determine when we can aggregate over the whole ensemble and when we must first calculate statistics by individual trajectories and only then aggregate
-[] Determine the law that can be used to calculate the required number of steps
-
+- Generate such many iterations, so that the most probably trajectory exctly corresponds to the theoretical prediction.
+- Find the most probable trajectories with different number of iterations (by sampling the iteration set) and find threshold, when the number of iterations is enough
+- Look how this threshold depends on the number of steps
+- Find the variation and other statistic values of the most probable positions depending on time
+- Check different definitions of "the most probable trajectory" (see in *Rationale* section below) and determine when we can aggregate over the whole ensemble and when we must first calculate statistics by individual trajectories and only then aggregate
+- Determine the law that can be used to calculate the required number of steps
 
 # Rationale
 Intuitively this should be true, because displacement of the particle after `N/10` approximates with normal distribution. Log probability of normal distribution is a squere function -- just like a Lagrangian of a free particle. When we speak about trajectory, we consider combined events (at time `t_1` particle is here and at `t_2` there), so log probabilities are sumed up. The most probable trajectory is the one with the minimal total (or "integral") log probability, which corresponds to action functional minimization in Lagrangian mechanics.
