@@ -20,3 +20,9 @@ Where:
 - `YYYYMMDDHHMMSS` is the datetime of the simulator start
 - `thread_id` is the sequence number of the thread in this run
 - `chunk_number` is the sequence number of the chunk in this run
+
+
+# Experiment List
+## tag: lagrangian
+А bunch of experiments aimed to prove that particle motion in a field can be simulated with a random walk.
+- Experiment 1: uniform motion
