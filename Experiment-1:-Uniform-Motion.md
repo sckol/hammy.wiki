@@ -20,7 +20,20 @@ Intuitively this should be true, because displacement of the particle after `N/1
 # Hypothesis
 ## Hypothesis 1: simple walk
 ### Overview
+We make a balanced random walk on unlimited 1D lattice with probability. At each point particle moves either left or right. After `N` steps we check the final position -- if it does't have target value, we drop this iteration. In practice, we have multiple target values to check how convergence depends on particle speed.
+
+We divide each iteration into 6 equal parts and check particle position after `N/6`, `2N/6`, ..., `5N/6` steps. The choice of checkpoints gives us possibility to check if how convergency changes when we going from the beginning to the end of a trajectory.
+
+After each checkpoint we add additional checkpoints `N+1`, `N+5`, `N+10`, `N+50`, `N+100` to check correlation self-correlation of the process after leaving only iterations that ended on the target position.
+
 ### Concrete Numbers
+For start, take `N=6000`.
+
+For target positions, take `{0, -6, 6, 12, 60, 120, 600}`. If convergece to 600 will be slow, we can stop experiment before we reach it.
+
+### Column list
+1. 
+
 ### Implementations
 1-20
 ### Incorrect Implementations List
