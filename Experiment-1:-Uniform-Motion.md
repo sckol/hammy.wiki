@@ -18,7 +18,7 @@ Intuitively this should be true, because displacement of the particle after `N/1
 "The most probable" trajectory can be understood in two ways. First -- we check the most probable position at each time in set. Second -- for each iteration we form a tuple of positions for give set of times and find the most probable tuple. Obviously the second way requires more iterations to converge but is closer to the physical sense.
 
 # Hypothesis
-## Hypothesis 1: simple walk
+## Hypothesis 1: Simple Walk
 ### Overview
 We make a balanced random walk on unlimited 1D lattice with probability. At each point particle moves either left or right. After `N` steps we check the final position -- if it does't have target value, we drop this iteration. In practice, we have multiple target values to check how convergence depends on particle speed.
 
