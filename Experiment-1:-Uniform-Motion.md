@@ -32,7 +32,38 @@ For start, take `N=6000`.
 For target positions, take `{0, -6, 6, 12, 60, 120, 600}`. If convergece to 600 will be slow, we can stop experiment before we reach it.
 
 ### Column list
-1. 
+1. epoch (UInt64) -- ordinal number of a successful epoch (epoch is successful if it is finished on the target position)
+2. target_position (LowCardinalyty(Int32)) -- what was the final position in epoch
+3. checkpoint10_position (Int32) - position at time `N/6`
+4. checkpoint11_position (Int32) - position at time `N/6+1`
+4. checkpoint11_position (Int32) - position at time `N/6+5`
+4. checkpoint11_position (Int32) - position at time `N/6+10`
+4. checkpoint11_position (Int32) - position at time `N/6+50`
+4. checkpoint11_position (Int32) - position at time `N/6+100`
+3. checkpoint10_position (Int32) - position at time `2N/6`
+4. checkpoint11_position (Int32) - position at time `2N/6+1`
+4. checkpoint11_position (Int32) - position at time `2N/6+5`
+4. checkpoint11_position (Int32) - position at time `2N/6+10`
+4. checkpoint11_position (Int32) - position at time `2N/6+50`
+4. checkpoint11_position (Int32) - position at time `2N/6+100`
+3. checkpoint10_position (Int32) - position at time `3N/6`
+4. checkpoint11_position (Int32) - position at time `3N/6+1`
+4. checkpoint11_position (Int32) - position at time `3N/6+5`
+4. checkpoint11_position (Int32) - position at time `3N/6+10`
+4. checkpoint11_position (Int32) - position at time `3N/6+50`
+4. checkpoint11_position (Int32) - position at time `3N/6+100`
+3. checkpoint10_position (Int32) - position at time `4N/6`
+4. checkpoint11_position (Int32) - position at time `4N/6+1`
+4. checkpoint11_position (Int32) - position at time `4N/6+5`
+4. checkpoint11_position (Int32) - position at time `4N/6+10`
+4. checkpoint11_position (Int32) - position at time `4N/6+50`
+4. checkpoint11_position (Int32) - position at time `4N/6+100`
+3. checkpoint10_position (Int32) - position at time `5N/6`
+4. checkpoint11_position (Int32) - position at time `5N/6+1`
+4. checkpoint11_position (Int32) - position at time `5N/6+5`
+4. checkpoint11_position (Int32) - position at time `5N/6+10`
+4. checkpoint11_position (Int32) - position at time `5N/6+50`
+4. checkpoint11_position (Int32) - position at time `5N/6+100`
 
 ### Implementations
 1-20
