@@ -25,4 +25,4 @@ Where:
 # Experiment List
 ## tag: lagrangian
 А bunch of experiments aimed to prove that particle motion in a field can be simulated with a random walk.
-- [Experiment 1: Uniform Motion](wiki/Experiment-1:-Uniform-Motion) Experiment 1: uniform motion
+- [[Experiment 1: Uniform Motion|Experiment-1:-Uniform-Motion]] Experiment 1: uniform motion
