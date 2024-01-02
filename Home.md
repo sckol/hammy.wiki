@@ -1,4 +1,4 @@
-Experiments with random walks and pipeline to run them.
+**Hammy** is a software to experiment with random walks and pipeline to run them.
 
 ## Running
 The program requires large stack size for simulation. So you have to increase it in your system or set to unlimited.
