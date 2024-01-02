@@ -29,7 +29,9 @@ After each checkpoint we add additional checkpoints `N+1`, `N+5`, `N+10`, `N+50`
 ### Concrete Numbers
 For start, take `N=6000`.
 
-For target positions, take `{0, -6, 6, 12, 60, 120, 600}`. If convergece to 600 will be slow, we can stop experiment before we reach it.
+For target positions, take `{0, 6, 12, 60, 120, 600}` both in positive and negative directions. If convergece to 600 will be slow, we can stop experiment before we reach it.
+
+*UPD*: After experiment it become clear that convergence for 600 will require too much iterations (see details in the Result section).
 
 ### Column list
 1. epoch (UInt64) -- ordinal number of a successful epoch (epoch is successful if it is finished on the target position)
@@ -65,8 +67,16 @@ For target positions, take `{0, -6, 6, 12, 60, 120, 600}`. If convergece to 600 
 4. checkpoint54_position (Int32) - position at time `5N/6+50`
 4. checkpoint55_position (Int32) - position at time `5N/6+100`
 
-### Implementations
-1-20
-### Incorrect Implementations List
-
 # Results
+## It would be very hard to study motion with large speeds
+After running experiment locally it become clear that convergence for target position equal 600 will be very slow. Below are the number of iterations with different target positions (statistics is valid only as order of magnitude because contains data from different implementations):
+|target_position  |count()  |
+|-----------------|---------|
+|               0 |  107993 |
+|              12 |  107966 |
+|              60 |   80531 |
+|             120 |   32619 |
+|             122 |   15195 |
+|             222 |     854 |
+
+It is reasonable because target position 600 corresponds to `0.1` of maximal speed ("speed of light") and so is extremely unprobable.
