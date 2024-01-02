@@ -31,44 +31,47 @@ For start, take `N=6000`.
 
 For target positions, take `{0, 6, 12, 60, 120, 600}` both in positive and negative directions. If convergece to 600 will be slow, we can stop experiment before we reach it.
 
-*UPD*: After experiment it become clear that convergence for 600 will require too much iterations (see details in the Result section).
+**UPD**: After experiment it become clear that convergence for 600 will require too much iterations (see details in the *Result* section).
 
 ### Column list
-1. epoch (UInt64) -- ordinal number of a successful epoch (epoch is successful if it is finished on the target position)
-2. target_position (LowCardinalyty(Int32)) -- what was the final position in epoch
-3. checkpoint10_position (Int32) - position at time `N/6`
-4. checkpoint11_position (Int32) - position at time `N/6+1`
-4. checkpoint12_position (Int32) - position at time `N/6+5`
-4. checkpoint13_position (Int32) - position at time `N/6+10`
-4. checkpoint14_position (Int32) - position at time `N/6+50`
-4. checkpoint15_position (Int32) - position at time `N/6+100`
-3. checkpoint20_position (Int32) - position at time `2N/6`
-4. checkpoint21_position (Int32) - position at time `2N/6+1`
-4. checkpoint22_position (Int32) - position at time `2N/6+5`
-4. checkpoint23_position (Int32) - position at time `2N/6+10`
-4. checkpoint24_position (Int32) - position at time `2N/6+50`
-4. checkpoint25_position (Int32) - position at time `2N/6+100`
-3. checkpoint30_position (Int32) - position at time `3N/6`
-4. checkpoint31_position (Int32) - position at time `3N/6+1`
-4. checkpoint32_position (Int32) - position at time `3N/6+5`
-4. checkpoint33_position (Int32) - position at time `3N/6+10`
-4. checkpoint34_position (Int32) - position at time `3N/6+50`
-4. checkpoint35_position (Int32) - position at time `3N/6+100`
-3. checkpoint40_position (Int32) - position at time `4N/6`
-4. checkpoint41_position (Int32) - position at time `4N/6+1`
-4. checkpoint42_position (Int32) - position at time `4N/6+5`
-4. checkpoint43_position (Int32) - position at time `4N/6+10`
-4. checkpoint44_position (Int32) - position at time `4N/6+50`
-4. checkpoint45_position (Int32) - position at time `4N/6+100`
-3. checkpoint50_position (Int32) - position at time `5N/6`
-4. checkpoint51_position (Int32) - position at time `5N/6+1`
-4. checkpoint52_position (Int32) - position at time `5N/6+5`
-4. checkpoint53_position (Int32) - position at time `5N/6+10`
-4. checkpoint54_position (Int32) - position at time `5N/6+50`
-4. checkpoint55_position (Int32) - position at time `5N/6+100`
+| Column Name               | Column Type                  | Description                                              |
+|---------------------------|------------------------------|----------------------------------------------------------|
+| epoch                     | UInt64                       | Ordinal number of a successful epoch (epoch is successful if it is finished on the target position) |
+| target_position           | LowCardinality(Int32)        | Final position in epoch                                  |
+| checkpoint10_position     | Int32                        | Position at time `N/6`                                   |
+| checkpoint11_position     | Int32                        | Position at time `N/6+1`                                 |
+| checkpoint12_position     | Int32                        | Position at time `N/6+5`                                 |
+| checkpoint13_position     | Int32                        | Position at time `N/6+10`                                |
+| checkpoint14_position     | Int32                        | Position at time `N/6+50`                                |
+| checkpoint15_position     | Int32                        | Position at time `N/6+100`                               |
+| checkpoint20_position     | Int32                        | Position at time `2N/6`                                  |
+| checkpoint21_position     | Int32                        | Position at time `2N/6+1`                                |
+| checkpoint22_position     | Int32                        | Position at time `2N/6+5`                                |
+| checkpoint23_position     | Int32                        | Position at time `2N/6+10`                               |
+| checkpoint24_position     | Int32                        | Position at time `2N/6+50`                               |
+| checkpoint25_position     | Int32                        | Position at time `2N/6+100`                              |
+| checkpoint30_position     | Int32                        | Position at time `3N/6`                                  |
+| checkpoint31_position     | Int32                        | Position at time `3N/6+1`                                |
+| checkpoint32_position     | Int32                        | Position at time `3N/6+5`                                |
+| checkpoint33_position     | Int32                        | Position at time `3N/6+10`                               |
+| checkpoint34_position     | Int32                        | Position at time `3N/6+50`                               |
+| checkpoint35_position     | Int32                        | Position at time `3N/6+100`                              |
+| checkpoint40_position     | Int32                        | Position at time `4N/6`                                  |
+| checkpoint41_position     | Int32                        | Position at time `4N/6+1`                                |
+| checkpoint42_position     | Int32                        | Position at time `4N/6+5`                                |
+| checkpoint43_position     | Int32                        | Position at time `4N/6+10`                               |
+| checkpoint44_position     | Int32                        | Position at time `4N/6+50`                               |
+| checkpoint45_position     | Int32                        | Position at time `4N/6+100`                              |
+| checkpoint50_position     | Int32                        | Position at time `5N/6`                                  |
+| checkpoint51_position     | Int32                        | Position at time `5N/6+1`                                |
+| checkpoint52_position     | Int32                        | Position at time `5N/6+5`                                |
+| checkpoint53_position     | Int32                        | Position at time `5N/6+10`                               |
+| checkpoint54_position     | Int32                        | Position at time `5N/6+50`                               |
+| checkpoint55_position     | Int32                        | Position at time `5N/6+100`                              |
+
 
 # Results
-## It would be very hard to study motion with large speeds
+## It would be hard to study motion with large speeds
 After running experiment locally it become clear that convergence for target position equal 600 will be very slow. Below are the number of iterations with different target positions (statistics is valid only as order of magnitude because contains data from different implementations):
 |target_position  |count()  |
 |-----------------|---------|
